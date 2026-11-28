@@ -22,6 +22,8 @@ public class RunnerDefinition
     [JsonPropertyName("adjustmentFactor")]
     public double? AdjustmentFactor { get; init; }
 
+    // Betfair sends a non-finite BSP as a string, e.g. "bsp":"Infinity".
+    [JsonNumberHandling(JsonNumberHandling.AllowNamedFloatingPointLiterals)]
     [JsonPropertyName("bsp")]
     [DataMember(Name = "bsp")]
     public double? BspLiability { get; init; }

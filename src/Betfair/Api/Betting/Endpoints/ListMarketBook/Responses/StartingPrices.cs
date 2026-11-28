@@ -11,6 +11,7 @@ public class StartingPrices
     /// This data is cached and update every 60 seconds.
     /// Please note: Type Double may contain numbers, INF, -INF, and NaN.
     /// </summary>
+    [JsonNumberHandling(JsonNumberHandling.AllowNamedFloatingPointLiterals)]
     [JsonPropertyName("nearPrice")]
     public double? NearPrice { get; init; }
 
@@ -21,6 +22,7 @@ public class StartingPrices
     /// This data is cached and updated every 60 seconds.
     /// Please note: Type Double may contain numbers, INF, -INF, and NaN.
     /// </summary>
+    [JsonNumberHandling(JsonNumberHandling.AllowNamedFloatingPointLiterals)]
     [JsonPropertyName("farPrice")]
     public double? FarPrice { get; init; }
 
@@ -42,6 +44,7 @@ public class StartingPrices
     /// Gets the final BSP price for this runner. Only available for a BSP market that has been reconciled.
     /// Please note: for REMOVED runners the actualSP will be returned as 'NaN. Value may be returned as 'Infinity' if no BSP can be calculated.
     /// </summary>
+    [JsonNumberHandling(JsonNumberHandling.AllowNamedFloatingPointLiterals)]
     [JsonPropertyName("actualSP")]
     public double? ActualSp { get; init; }
 }

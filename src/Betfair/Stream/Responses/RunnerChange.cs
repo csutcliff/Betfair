@@ -22,6 +22,7 @@ public class RunnerChange
     [DataMember(Name = "trd")]
     public List<List<double>>? Traded { get; set; }
 
+    [JsonNumberHandling(JsonNumberHandling.AllowNamedFloatingPointLiterals)]
     [JsonPropertyName("spf")]
     [DataMember(Name = "spf")]
     public double? StartingPriceFar { get; set; }
@@ -38,6 +39,7 @@ public class RunnerChange
     [DataMember(Name = "spl")]
     public List<List<double>>? StartingPriceLay { get; set; }
 
+    [JsonNumberHandling(JsonNumberHandling.AllowNamedFloatingPointLiterals)]
     [JsonPropertyName("spn")]
     [DataMember(Name = "spn")]
     public double? StartingPriceNear { get; set; }
